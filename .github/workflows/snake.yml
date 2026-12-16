@@ -1,0 +1,39 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Kevin-The-Cyber-Coder
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=%2338BDF8&color_dots=%230B1226,%231E3A8A,%232563EB,%2338BDF8,%238B5CF6
+            dist/snake-light.svg?palette=github-light&color_snake=%232563EB&color_dots=%23EAF6FF,%23BAE6FD,%2338BDF8,%232563EB,%237C3AED
+
+      - name: Publish snake to the output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true
+          user_name: github-actions[bot]
+          user_email: github-actions[bot]@users.noreply.github.com
+          commit_message: "chore: refresh contribution snake [skip ci]"
