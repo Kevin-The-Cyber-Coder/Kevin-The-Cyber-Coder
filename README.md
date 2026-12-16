@@ -1,269 +1,351 @@
 <div align="center">
 
-<!-- CUSTOMIZE: Replace banner if desired -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1f29&height=180&section=header&text=MUKESHIMANA%20KEVIN&fontSize=42&fontColor=00ff9c&fontAlignY=40&animation=fadeIn&desc=Software%20Engineer%20%7C%20Game%20Developer%20%7C%20Full-Stack%20Engineer&descAlignY=62&descSize=16&descColor=8b949e" width="100%" alt="Mukeshimana Kevin banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111827,100:1e3a8a&height=220&section=header&text=MUKESHIMANA%20KEVIN&fontSize=44&fontColor=58A6FF&fontAlignY=38&animation=fadeIn&desc=Kevin%20The%20Cyber%20Coder%20%E2%80%A2%20Building%20Digital%20Solutions%20from%20Rwanda&descAlignY=60&descSize=16&descColor=c9d1d9" width="100%" alt="Mukeshimana Kevin - Kevin The Cyber Coder banner" />
+
+<br/>
+
+<img src="logo.png" width="180" alt="Portrait of Mukeshimana Kevin (Kevin The Cyber Coder)" style="border-radius:50%;" />
+
+<br/><br/>
+
+# MUKESHIMANA KEVIN
+### **KEVIN THE CYBER CODER**
+
+**Full-Stack Software Developer | AI Enthusiast | Technology Innovator | Aspiring Entrepreneur**
 
 <br/>
 
 <a href="https://github.com/Kevin-The-Cyber-Coder">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineer;Full-Stack+Developer;Game+Developer;Java+%26+C%2B%2B+Developer;Mobile+Developer;Backend+Engineer;Creative+Problem+Solver&font=Fira+Code&center=true&width=560&height=45&color=00FF9C&vCenter=true&size=22&pause=1200&background=00000000" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=780&lines=Full-Stack+Software+Developer;AI+%26+Agentic+Systems+Enthusiast;Software+Engineering;Cybersecurity+Enthusiast;Technology+Innovator;Building+Digital+Solutions+That+Matter" alt="Typing animation introducing Kevin The Cyber Coder" />
 </a>
 
-<sub>Building fast, scalable, and well-engineered software — from backend systems to game engines.</sub>
+<br/>
 
-<br/><br/>
+<p>
+  <em>Ambitious software developer from Kigali, Rwanda 🇷🇼 — building intelligent, scalable, and impactful digital solutions.</em>
+</p>
 
-<!-- Social / contact badges -->
-<a href="https://github.com/Kevin-The-Cyber-Coder"><img src="https://img.shields.io/badge/GitHub-Kevin--The--Cyber--Coder-0d1117?style=for-the-badge&logo=github&logoColor=00ff9c" alt="GitHub"/></a>
-<a href="mailto:mukeshimanakevin20@gmail.com"><img src="https://img.shields.io/badge/Email-mukeshimanakevin20%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" alt="Email"/></a>
-<!-- CUSTOMIZE: LinkedIn -->
-<a href="https://linkedin.com/in/KevinDevTeamPK"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn"/></a>
-<!-- CUSTOMIZE: Portfolio -->
-<a href="https://Kevin.dev j"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff9c" alt="Portfolio"/></a>
+<p>
+  <a href="https://github.com/Kevin-The-Cyber-Coder"><img src="https://img.shields.io/badge/GitHub-Kevin--The--Cyber--Coder-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="GitHub profile" /></a>
+  <a href="mailto:mukeshimanakevin20@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email Mukeshimana Kevin" /></a>
+  <a href="https://linkedin.com/in/KevinDevTeamPK"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn profile" /></a>
+  <a href="https://x.com/KevinDevTeamPK"><img src="https://img.shields.io/badge/X-Follow-0D1117?style=for-the-badge&logo=x&logoColor=58A6FF" alt="X profile" /></a>
+  <a href="https://discord.com/users/Kevincoder250"><img src="https://img.shields.io/badge/Discord-Connect-0D1117?style=for-the-badge&logo=discord&logoColor=58A6FF" alt="Discord profile" /></a>
+</p>
 
-<br/><br/>
-
-<!-- Live stats -->
-<img src="https://komarev.com/ghpvc/?username=Kevin-The-Cyber-Coder&label=Profile%20Views&color=00ff9c&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/Kevin-The-Cyber-Coder?label=Followers&style=flat-square&color=00ff9c&labelColor=0d1117" alt="Followers"/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Kevin-The-Cyber-Coder&label=Profile%20Views&color=1f6feb&style=flat-square" alt="Profile views counter" />
+  <img src="https://img.shields.io/github/followers/Kevin-The-Cyber-Coder?label=Followers&style=flat-square&color=1f6feb&labelColor=0d1117" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/Kevin-The-Cyber-Coder?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=flat-square&color=1f6feb&labelColor=0d1117" alt="Total GitHub stars" />
+  <img src="https://img.shields.io/badge/Location-Kigali%2C%20Rwanda-0D1117?style=flat-square&logo=googlemaps&logoColor=58A6FF" alt="Location Kigali Rwanda" />
+</p>
 
 </div>
 
-<br/>
+---
 
-## `01` ABOUT
+## About Me
 
-```text
-$ whoami
-Mukeshimana Kevin — Software Engineer | Game Developer | Full-Stack Engineer
-Based in Rwanda 🇷🇼
+I am **Mukeshimana Kevin**, also known as **Kevin The Cyber Coder** — a passionate software developer and technology enthusiast based in **Kigali, Rwanda**. I build practical digital products with a focus on clean engineering, real-world impact, and continuous growth.
 
-$ cat mission.txt
-Design and build fast, scalable, and well-architected software —
-from backend systems and full-stack applications to game engines
-and high-performance programs.
+My journey in software development is driven by curiosity and discipline: I enjoy turning ideas into working systems, learning modern technologies, and solving problems that matter. My interests span **full-stack development, artificial intelligence, agentic AI, cybersecurity, automation, database engineering, mobile development, game development, embedded systems, robotics, IoT, and machine learning**.
 
-$ cat focus.txt
-→ Software Engineering & System Design
-→ Full-Stack Development
-→ Game Development (C++, C#, Unity, Unreal Engine)
-→ Mobile Development
-→ Automation & Backend Systems
-```
+Beyond coding, I am deeply interested in **entrepreneurship, technology leadership, and innovation**. Through my work and my brand, **Cyber Coding Arena**, I aim to contribute to Rwanda's growing digital ecosystem and build solutions that can create meaningful global impact.
 
-<br/>
+- 🔭 **Focus:** Building intelligent, scalable, and user-centered software products.
+- 🌱 **Learning:** Advanced full-stack engineering, AI-powered applications, and secure system design.
+- 🤝 **Open to:** Collaboration, open-source contribution, and impactful technology projects.
+- 💡 **Mindset:** Think critically, build with purpose, and keep improving.
 
-## `02` TERMINAL
+> **"Don't just dream about the future of technology. Be one of the people building it."**
 
-```bash
-$ whoami
-mukeshimana-kevin
+---
 
-$ cat skills.txt
-Java · C++ · JavaScript · TypeScript · Python · Ruby · PHP
-C# · Swift · Kotlin · Dart · SQL
-
-$ ./build --project current
-[■■■■■■■■■■□□] compiling...
-✔ build successful
-
-$ git status
-On branch main
-Your code is ahead of yesterday by 1 commit.
-
-$ systemctl status developer.service
-● developer.service - Mukeshimana Kevin
-   Active: active (running)
-   Uptime: shipping code daily
-```
-
-<br/>
-
-## `03` TECH STACK
+## Quick Professional Overview
 
 <table>
-<tr><td><b>Frontend</b></td><td>JavaScript · TypeScript · HTML5 · CSS3</td></tr>
-<tr><td><b>Backend</b></td><td>Java · Python · Ruby · PHP · SQL</td></tr>
-<tr><td><b>Mobile</b></td><td>Kotlin (Android) · Swift (iOS) · Dart</td></tr>
-<tr><td><b>Game Development</b></td><td>C++ — high-performance applications, game development, game engines, Unreal Engine · C# — Unity</td></tr>
-<tr><td><b>Databases</b></td><td>SQL</td></tr>
-<tr><td><b>Languages</b></td><td>Java · C++ · JavaScript · TypeScript · Python · Ruby · PHP · C# · Swift · Kotlin · Dart · SQL</td></tr>
-<tr><td><b>Tools & Workflow</b></td><td>Git · GitHub · Linux</td></tr>
+  <tr>
+    <td><b>Professional Name</b></td>
+    <td>Mukeshimana Kevin</td>
+  </tr>
+  <tr>
+    <td><b>Developer Brand</b></td>
+    <td>Kevin The Cyber Coder</td>
+  </tr>
+  <tr>
+    <td><b>Title</b></td>
+    <td>Full-Stack Software Developer | AI Enthusiast | Technology Innovator | Aspiring Entrepreneur</td>
+  </tr>
+  <tr>
+    <td><b>Location</b></td>
+    <td>Kigali, Rwanda 🇷🇼</td>
+  </tr>
+  <tr>
+    <td><b>Brand / Company</b></td>
+    <td>Cyber Coding Arena</td>
+  </tr>
+  <tr>
+    <td><b>Core Interests</b></td>
+    <td>Software Engineering, AI & Agentic Systems, Cybersecurity, Automation, Cloud, Mobile, Game Dev, IoT</td>
+  </tr>
+  <tr>
+    <td><b>Portfolio</b></td>
+    <td><a href="https://github.com/Kevin-The-Cyber-Coder">github.com/Kevin-The-Cyber-Coder</a></td>
+  </tr>
 </table>
 
-<div align="center">
+---
 
-<img src="https://skillicons.dev/icons?i=java,cpp,javascript,typescript,python,ruby,php,cs,swift,kotlin,dart,html,css,git,github,linux,androidstudio,unity,unrealengine&theme=dark&perline=10" alt="Tech stack icons"/>
+## Technical Skills
 
-</div>
+> A transparent snapshot of my toolkit — technologies are grouped by practical use and learning focus.
 
-<br/>
+### Core Languages (used across public projects)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=dark" alt="Core language icons" />
+</p>
 
-## `04` DEVELOPMENT DOMAINS
+`JavaScript` · `TypeScript` · `Python` · `HTML5` · `CSS3` · `PHP` · `C++` · `SQL`
 
-<table align="center">
-<tr>
-<td align="center" width="200">💻<br/><b>Software Engineering</b><br/><sub>System design & clean architecture</sub></td>
-<td align="center" width="200">🎮<br/><b>Game Development</b><br/><sub>Engines, gameplay & systems</sub></td>
-<td align="center" width="200">🌐<br/><b>Web Development</b><br/><sub>Full-stack applications</sub></td>
-</tr>
-<tr>
-<td align="center" width="200">📱<br/><b>Mobile Development</b><br/><sub>Native Android & iOS</sub></td>
-<td align="center" width="200">⚙️<br/><b>Backend Engineering</b><br/><sub>APIs & services</sub></td>
-<td align="center" width="200">🧠<br/><b>Automation & Scripting</b><br/><sub>Tooling & efficiency</sub></td>
-</tr>
-</table>
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=dark" alt="Frontend technology icons" />
+</p>
 
-<br/>
+`React` · `Next.js` · `Vue` · `Tailwind CSS` · `Redux` · `Vite` · `Responsive UI`
 
-## `05` GAME MODE 🎮
+### Backend & APIs
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" alt="Backend technology icons" />
+</p>
 
-<div align="center">
-<img src="https://img.shields.io/badge/MODE-GAME%20DEVELOPMENT-00ff9c?style=for-the-badge&labelColor=0d1117" alt="Game mode"/>
-</div>
+`Node.js` · `Express.js` · `Django` · `FastAPI` · `REST APIs`
 
-```text
-> engines.list()
-["Unreal Engine", "Unity"]
+### Databases & Backend Services
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark" alt="Database icons" />
+</p>
 
-> languages.game_dev
-["C++", "C#"]
+`MongoDB` · `MySQL` · `PostgreSQL` · `Firebase`
 
-> focus
-→ Gameplay programming
-→ Engine-level systems & architecture
-→ High-performance, low-latency code
-→ Core game systems (physics, state, input)
-```
+### Mobile, Game Dev & Systems (strength areas)
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=dark" alt="Mobile and game development icons" />
+</p>
 
-Programming games at the engine level — not just building on top of one, but understanding how the systems underneath it work.
+`Android` · `Kotlin` · `Swift` · `Dart / Flutter` · `Java` · `C#` · `Unity` · `Unreal Engine` · `Game Systems`
 
-<br/>
+### AI, Automation & Emerging Tech
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" alt="AI technology icons" />
+</p>
 
-## `06` CONTRIBUTION MATRIX
+`Artificial Intelligence` · `Generative AI` · `AI Assistants` · `Agentic Workflows` · `AI Integration` · `Automation` · `Machine Learning` · `IoT` · `Robotics` · `Embedded Systems`
 
-<div align="center">
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=dark" alt="Tools and platform icons" />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kevin-The-Cyber-Coder&theme=react-dark&hide_border=true&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff" alt="Contribution activity graph" width="100%"/>
-
-</div>
-
-<br/>
-
-## `07` DEVELOPER METRICS
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kevin-The-Cyber-Coder&show_icons=true&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin-The-Cyber-Coder&layout=compact&theme=react&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Kevin-The-Cyber-Coder&theme=dark&hide_border=true&background=0D1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" alt="GitHub streak"/>
-
-</div>
-
-<br/>
+`Git` · `GitHub` · `VS Code` · `Postman` · `Docker` · `Vercel` · `Render` · `Linux` · `AWS (learning)`
 
 <details>
-<summary><b>🏆 GitHub Trophies</b></summary>
-<br/>
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=darkhub&no-frame=true&margin-w=8&column=6" alt="GitHub trophies"/>
-
-</div>
+  <summary><b>Skill transparency note</b></summary>
+  <br/>
+  I actively build with JavaScript/TypeScript, web technologies, Node.js, Python, PHP, SQL, and C++ across public projects. I am also continuously learning and expanding my depth in areas such as Next.js, Django/FastAPI, cloud deployment, mobile/game development, cybersecurity, and advanced AI/agentic systems.
 </details>
 
-<br/>
+---
 
-## `08` CURRENTLY BUILDING
-
-```bash
-$ git status
-
-Building:
-→ scalable backend systems
-→ game systems & engine-level tools
-→ full-stack developer tools
-→ experimental side projects
-```
-
-<sub><!-- CUSTOMIZE: Update the list above with your active projects --></sub>
-
-<br/>
-
-## `09` FEATURED PROJECTS
-
-<!-- CUSTOMIZE: Replace with real project details -->
-<table>
-<tr>
-<td width="50%">
-
-**[Smart Kigalu](https://github.com/Kevin-The-Cyber-Coder/Smart-Kigali.git)**
-<br/>Smart City Reporting App
-<br/><br/>
-`Java` `Spring` `SQL`
-
-</td>
-<td width="50%">
-
-**[School Management System](https://github.com/Kevin-The-Cyber-Coder/SMS.git)**
-<br/>School Data Management System.
-<br/><br/>
-`C++` `Unreal Engine`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**[HingaFresh](https://github.com/Kevin-The-Cyber-Coder/HingaFresh.git)**
-<br/>Modern Agriculture With Modern Technologies.
-<br/><br/>
-`TypeScript` `React` `Node.js`
-
-</td>
-<td width="50%">
-
-**[ChatBookApp](https://github.com/Kevin-The-Cyber-Coder/YOUR_REPO_04)**
-<br/>Social Media Connection Application.
-<br/><br/>
-`Kotlin` `Android`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## `10` CONNECT
+## Technology Stack
 
 <div align="center">
 
-<a href="https://github.com/Kevin-The-Cyber-Coder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<!-- CUSTOMIZE: LinkedIn -->
-<a href="https://linkedin.com/in/KevinDevTeamPK"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:mukeshimanakevin20@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<!-- CUSTOMIZE: Portfolio -->
-<a href="https://Kevin.Dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<!-- CUSTOMIZE: X/Twitter -->
-<a href="https://x.com/KevinDevTeamPK"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter"/></a>
-<!-- CUSTOMIZE: Discord -->
-<a href="https://discord.com/users/Kevincoder250"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+| Domain | Technologies |
+|---|---|
+| **Languages** | JavaScript, TypeScript, Python, PHP, C++, SQL, HTML5, CSS3 *(also exploring: Java, C#, Ruby, Swift, Kotlin, Dart)* |
+| **Frontend** | React, Next.js, Vue, Tailwind CSS, Redux, Responsive Design |
+| **Backend** | Node.js, Express.js, Django, FastAPI, RESTful APIs |
+| **Databases** | MongoDB, MySQL, PostgreSQL, Firebase |
+| **AI & Emerging Tech** | AI Integration, Generative AI, Agentic Workflows, Automation, ML, IoT, Robotics, Embedded Systems |
+| **Mobile & Game Dev** | Android/Kotlin, Swift/iOS, Flutter/Dart, Unity (C#), Unreal Engine (C++) |
+| **Tools & Platforms** | Git, GitHub, VS Code, Postman, Docker, Vercel, Render, Linux, AWS |
 
 </div>
 
-<br/>
+---
+
+## Featured Projects
+
+A selection of real projects and concepts that reflect what I build and where I'm headed. Repository/demo links are included only where verified.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>GuraNeza</h3>
+      <p>An e-commerce marketplace concept connecting local sellers and customers in Rwanda — evolving into a secure multi-vendor platform with RBAC, seller onboarding, and admin operations.</p>
+      <p><b>Stack:</b> JavaScript, MERN (MongoDB, Express, React, Node.js)</p>
+      <p><b>Status:</b> Live (evolving)</p>
+      <p>
+        <a href="https://github.com/Kevin-The-Cyber-Coder/GuraNeza">Repository</a> ·
+        <a href="https://guraneza-ja1a.onrender.com/">Live Demo</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ESSA Nyarugunga School Management System</h3>
+      <p>A full-stack school management platform for ESSA Nyarugunga with a public website, admissions flow, and secure role-based portals.</p>
+      <p><b>Stack:</b> JavaScript, Full-Stack Web</p>
+      <p><b>Status:</b> Live</p>
+      <p>
+        <a href="https://github.com/Kevin-The-Cyber-Coder/essa-nyarugunga-sms">Repository</a> ·
+        <a href="https://essa-nyarugunga-school-complex-syst-eta.vercel.app/">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Developer Portfolio (Mac OS Inspired)</h3>
+      <p>An interactive developer portfolio concept inspired by the macOS desktop experience, designed to showcase projects and personality in a memorable way.</p>
+      <p><b>Stack:</b> TypeScript, Web UI</p>
+      <p><b>Status:</b> In Progress</p>
+      <p>
+        <a href="https://github.com/Kevin-The-Cyber-Coder/me-mac-os">Repository</a> ·
+        <i>Live demo: to be added</i>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AI Chat Hub (AI Assistant Project)</h3>
+      <p>An AI-powered chat/assistant project exploring practical AI integration and conversational experiences for real use cases.</p>
+      <p><b>Stack:</b> TypeScript, AI Integration</p>
+      <p><b>Status:</b> Prototype / Live demo available</p>
+      <p>
+        <a href="https://github.com/Kevin-The-Cyber-Coder/AI-Chat-Hub">Repository</a> ·
+        <a href="https://replit.com/@kevineniyomurin/AI-Chat-Hub">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Smart Kigali App</h3>
+      <p>A smart-city reporting application concept focused on improving urban issue reporting and community-driven response.</p>
+      <p><b>Stack:</b> Vue, Web App</p>
+      <p><b>Status:</b> Public repository</p>
+      <p>
+        <a href="https://github.com/Kevin-The-Cyber-Coder/Smart-Kigali-App">Repository</a> ·
+        <i>Live demo: to be added</i>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Hinga Fresh / MAKE IT AI ASSISTANT</h3>
+      <p><b>Hinga Fresh:</b> a smart agriculture initiative concept integrating IoT, robotics, and digital solutions. <b>MAKE IT AI ASSISTANT:</b> an AI assistant concept for software development, cybersecurity assistance, and agentic workflows.</p>
+      <p><b>Stack:</b> IoT / Robotics / AI (concept & research)</p>
+      <p><b>Status:</b> Concept / In Development</p>
+      <p>
+        <i>Public repository links will be added when available.</i>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><i>Want to see more? Explore all my repositories on <a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories">GitHub</a>.</i></p>
+
+---
+
+## What I'm Currently Exploring
+
+- 🚀 Advanced Full-Stack Development
+- 🤖 AI-powered applications and practical AI integration
+- 🧠 Agentic AI systems and agentic workflows
+- 🔐 Cybersecurity and secure software engineering
+- 🗄️ Database architecture and backend performance
+- ☁️ Cloud technologies and deployment
+- 🏗️ Software architecture and scalable applications
+- 🌍 Open-source development and collaboration
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
-──────────────────────────────
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kevin-The-Cyber-Coder&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="Kevin The Cyber Coder GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin-The-Cyber-Coder&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Top languages used by Kevin The Cyber Coder" />
 
-<sub>"Build. Break. Learn. Repeat."</sub>
+<br/>
 
-<sub>© Mukeshimana Kevin</sub>
+<img src="https://streak-stats.demolab.com/?user=Kevin-The-Cyber-Coder&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub contribution streak for Kevin The Cyber Coder" />
 
-──────────────────────────────
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kevin-The-Cyber-Coder&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" alt="GitHub activity graph for Kevin The Cyber Coder" width="100%" />
+
+</div>
+
+---
+
+## GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub profile trophies for Kevin The Cyber Coder" />
+
+</div>
+
+<p align="center"><sub>Stats and trophies are rendered by third-party GitHub services and may occasionally be unavailable.</sub></p>
+
+---
+
+## Developer Philosophy
+
+```text
+Build solutions, not just applications.
+Write clean, maintainable, and scalable code.
+Learn continuously and adapt fast.
+Think critically and solve real problems.
+Innovate with purpose.
+Collaborate, share knowledge, and contribute to open source.
+Turn ideas into working products.
+```
+
+<div align="center">
+
+**THINK. BUILD. INNOVATE. TRANSFORM.**
+
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+<p>I'm open to collaboration, open-source contributions, innovative projects, and meaningful tech conversations.</p>
+
+<a href="https://github.com/Kevin-The-Cyber-Coder"><img src="https://img.shields.io/badge/GitHub-Kevin--The--Cyber--Coder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:mukeshimanakevin20@gmail.com"><img src="https://img.shields.io/badge/Gmail-mukeshimanakevin20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://linkedin.com/in/KevinDevTeamPK"><img src="https://img.shields.io/badge/LinkedIn-KevinDevTeamPK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/KevinDevTeamPK"><img src="https://img.shields.io/badge/X-@KevinDevTeamPK-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://discord.com/users/Kevincoder250"><img src="https://img.shields.io/badge/Discord-Kevincoder250-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+
+<br/><br/>
+
+<a href="https://github.com/Kevin-The-Cyber-Coder?tab=followers"><img src="https://img.shields.io/badge/Follow_on_GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Follow on GitHub" /></a>
+<a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Explore repositories" /></a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Build Something Meaningful
+
+I'm **Mukeshimana Kevin (Kevin The Cyber Coder)** — a developer focused on building real solutions, learning relentlessly, and creating technology that makes a difference.
+
+**"Think. Build. Innovate. Transform."**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:111827,100:0d1117&height=120&section=footer" width="100%" alt="Footer banner" />
 
 </div>
