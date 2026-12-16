@@ -286,27 +286,27 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-### MAKE IT AI ASSISTANT
+### AI Chat Hub
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/project-ai-light.svg">
-    <img src="assets/project-ai-dark.svg" width="180" alt="MAKE IT AI ASSISTANT glass project icon">
+    <img src="assets/project-ai-dark.svg" width="180" alt="AI Chat Hub glass project icon">
   </picture>
 </p>
 
 <p align="center">
-  An AI-powered assistant concept for software development, cybersecurity assistance, and agentic workflows — designed to support developers with intelligent, context-aware automation.
+  A full-stack AI chat application with a React + Vite frontend and Express API — streaming chat, markdown and image rendering, conversation folders, authentication, and OpenAI-powered image generation.
 </p>
 
 <p align="center">
-  <code>AI</code> · <code>Agentic Workflows</code> · <code>Automation</code> · <code>Cybersecurity</code>
+  <code>TypeScript</code> · <code>React</code> · <code>Vite</code> · <code>Express 5</code> · <code>PostgreSQL</code> · <code>Drizzle ORM</code> · <code>Clerk</code> · <code>OpenAI</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> Concept / In Development &nbsp;·&nbsp;
-  <i>Public repository link will be added when available.</i>
+  <b>Status:</b> In Development &nbsp;·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/AI-Chat-Hub">Repository</a>
 </p>
 
 <p align="center">
@@ -374,7 +374,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  <sub>More public work: <a href="https://github.com/Kevin-The-Cyber-Coder/AI-Chat-Hub">AI Chat Hub</a>, <a href="https://github.com/Kevin-The-Cyber-Coder/Smart-Kigali-App">Smart Kigali App</a>, and all repositories on <a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories">GitHub</a>.</sub>
+  <sub>More public work: <a href="https://github.com/Kevin-The-Cyber-Coder/Smart-Kigali-App">Smart Kigali App</a> and all repositories on <a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories">GitHub</a>.</sub>
 </p>
 
 <p align="center">

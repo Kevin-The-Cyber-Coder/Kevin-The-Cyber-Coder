@@ -282,7 +282,7 @@ $projects = @(
     @{ Slug='guraneza';  Label='GURANEZA';  Category='MERN MARKETPLACE'; Accent=$dark.VIOLET },
     @{ Slug='essa';      Label='ESSA SMS';  Category='SCHOOL PLATFORM';  Accent=$dark.SKY },
     @{ Slug='portfolio'; Label='PORTFOLIO'; Category='MAC OS EXPERIENCE';Accent=$dark.VIOLET },
-    @{ Slug='ai';        Label='MAKE IT AI'; Category='AI ASSISTANT';    Accent=$dark.SKY }
+    @{ Slug='ai';        Label='AI CHAT HUB'; Category='AI CHAT PLATFORM'; Accent=$dark.SKY }
 )
 
 # ---------------------------------------------------------------------------
