@@ -9,8 +9,8 @@
   <g clip-path="url(#pill)">
     <g font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="22" letter-spacing="5" fill="url(#text)">
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-1600 0" dur="24s" repeatCount="indefinite"/>
-      <text x="40" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦</text>
-      <text x="1640" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦</text>
+      <text x="40" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;</text>
+      <text x="1640" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;</text>
     </g>
   </g>
 </svg>

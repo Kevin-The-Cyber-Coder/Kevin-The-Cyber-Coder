@@ -80,11 +80,11 @@ $heroTemplate = @'
     <rect x="40" y="28" width="1120" height="56" rx="18" fill="url(#glass)" stroke="url(#stroke)"/>
     <circle cx="68" cy="56" r="6" fill="#F87171"/><circle cx="88" cy="56" r="6" fill="#FBBF24"/><circle cx="108" cy="56" r="6" fill="#34D399"/>
     <text x="132" y="62" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.5" fill="{{TEXT}}">KEVIN OS</text>
-    <text x="236" y="62" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="{{MUTED}}">v2.0 · cyber edition</text>
+    <text x="236" y="62" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="{{MUTED}}">v2.0 &#183; cyber edition</text>
     <rect x="900" y="40" width="132" height="32" rx="16" fill="{{SKY}}" fill-opacity="0.10" stroke="{{SKY}}" stroke-opacity="0.35"/>
     <circle cx="920" cy="56" r="5" fill="#22C55E"><animate attributeName="r" values="4;6;4" dur="2.4s" repeatCount="indefinite"/></circle>
     <text x="934" y="61" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="{{SKY}}">ONLINE</text>
-    <text x="1128" y="61" text-anchor="end" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="1.5" fill="{{MUTED}}">KIGALI · RWANDA</text>
+    <text x="1128" y="61" text-anchor="end" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="1.5" fill="{{MUTED}}">KIGALI &#183; RWANDA</text>
 
     <!-- profile panel -->
     <rect x="40" y="110" width="640" height="400" rx="26" fill="url(#glass)" stroke="url(#stroke)"/>
@@ -99,8 +99,8 @@ $heroTemplate = @'
     <text x="76" y="222" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="54" font-weight="700" letter-spacing="1" fill="{{TEXT}}">MUKESHIMANA</text>
     <text x="76" y="282" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="54" font-weight="700" letter-spacing="1" fill="{{TEXT}}">KEVIN</text>
     <text x="76" y="328" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="28" font-style="italic" fill="{{SKY}}">Kevin The Cyber Coder</text>
-    <text x="76" y="364" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="{{MUTED}}">Full-Stack Software Developer · AI Enthusiast</text>
-    <text x="76" y="388" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="{{MUTED}}">Technology Innovator · Aspiring Entrepreneur</text>
+    <text x="76" y="364" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="{{MUTED}}">Full-Stack Software Developer &#183; AI Enthusiast</text>
+    <text x="76" y="388" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="{{MUTED}}">Technology Innovator &#183; Aspiring Entrepreneur</text>
     <line x1="76" y1="414" x2="644" y2="414" stroke="{{STROKE}}" stroke-opacity="0.45"/>
     <g font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">
       <rect x="76" y="436" width="112" height="32" rx="16" fill="{{SKY}}" fill-opacity="0.10" stroke="{{SKY}}" stroke-opacity="0.35"/><text x="132" y="457" text-anchor="middle" fill="{{SKY}}">FULL-STACK</text>
@@ -174,17 +174,17 @@ $terminalTemplate = @'
     <path d="M20 44 a24 24 0 0 1 24 -24 h912 a24 24 0 0 1 24 24 v24 h-960 z" fill="#FFFFFF" fill-opacity="{{GLASS1}}"/>
     <line x1="20" y1="68" x2="980" y2="68" stroke="{{STROKE}}" stroke-opacity="0.4"/>
     <circle cx="48" cy="44" r="5" fill="#F87171"/><circle cx="66" cy="44" r="5" fill="#FBBF24"/><circle cx="84" cy="44" r="5" fill="#34D399"/>
-    <text x="108" y="49" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="{{MUTED}}">kevin@cyber — zsh</text>
-    <text x="952" y="49" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="{{MUTED}}">80×24</text>
+    <text x="108" y="49" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="{{MUTED}}">kevin@cyber &#8212; zsh</text>
+    <text x="952" y="49" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="10" fill="{{MUTED}}">80&#215;24</text>
     <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14">
       <text x="56" y="108" fill="{{SKY}}">$ <tspan fill="{{TEXT}}">whoami</tspan></text>
-      <text x="56" y="134" fill="{{MUTED}}">mukeshimana kevin · full-stack developer</text>
+      <text x="56" y="134" fill="{{MUTED}}">mukeshimana kevin &#183; full-stack developer</text>
       <text x="56" y="170" fill="{{SKY}}">$ <tspan fill="{{TEXT}}">cat focus.txt</tspan></text>
-      <text x="56" y="196" fill="{{VIOLET}}">→ <tspan fill="{{MUTED}}">AI &amp; agentic systems</tspan></text>
-      <text x="56" y="218" fill="{{VIOLET}}">→ <tspan fill="{{MUTED}}">secure, scalable software</tspan></text>
-      <text x="56" y="240" fill="{{VIOLET}}">→ <tspan fill="{{MUTED}}">products with real-world impact</tspan></text>
+      <text x="56" y="196" fill="{{VIOLET}}">&#8594; <tspan fill="{{MUTED}}">AI &amp; agentic systems</tspan></text>
+      <text x="56" y="218" fill="{{VIOLET}}">&#8594; <tspan fill="{{MUTED}}">secure, scalable software</tspan></text>
+      <text x="56" y="240" fill="{{VIOLET}}">&#8594; <tspan fill="{{MUTED}}">products with real-world impact</tspan></text>
       <text x="56" y="276" fill="{{SKY}}">$ <tspan fill="{{TEXT}}">./mission --now</tspan></text>
-      <text x="56" y="302" fill="{{SKY}}">[■■■■■■■■■■] <tspan fill="{{MUTED}}">shipping meaningful work</tspan></text>
+      <text x="56" y="302" fill="{{SKY}}">[&#9632;&#9632;&#9632;&#9632;&#9632;&#9632;&#9632;&#9632;&#9632;&#9632;] <tspan fill="{{MUTED}}">shipping meaningful work</tspan></text>
       <rect x="372" y="288" width="9" height="18" fill="{{SKY}}"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
     </g>
   </g>
@@ -206,8 +206,8 @@ $marqueeTemplate = @'
   <g clip-path="url(#pill)">
     <g font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="22" letter-spacing="5" fill="url(#text)">
       <animateTransform attributeName="transform" type="translate" from="0 0" to="-1600 0" dur="24s" repeatCount="indefinite"/>
-      <text x="40" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  ✦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  ✦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  ✦</text>
-      <text x="1640" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  ✦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  ✦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  ✦</text>
+      <text x="40" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;</text>
+      <text x="1640" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;  THINK.  BUILD.  INNOVATE.  TRANSFORM.  &#10022;</text>
     </g>
   </g>
 </svg>
@@ -317,8 +317,8 @@ $footerTemplate = @'
     <rect x="40" y="30" width="1120" height="160" rx="28" fill="url(#glass)" stroke="url(#stroke)"/>
     <g clip-path="url(#panel)"><g transform="rotate(14 600 110)"><rect x="-200" y="0" width="220" height="220" fill="url(#shine)"><animateTransform attributeName="transform" type="translate" values="0 0;1600 0" dur="8s" repeatCount="indefinite"/></rect></g></g>
     <text x="600" y="94" text-anchor="middle" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="34" font-weight="700" fill="{{TEXT}}">LET'S BUILD SOMETHING MEANINGFUL</text>
-    <text x="600" y="132" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="6" fill="{{SKY}}">THINK · BUILD · INNOVATE · TRANSFORM</text>
-    <text x="600" y="162" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="2" fill="{{MUTED}}">MUKESHIMANA KEVIN · KIGALI, RWANDA</text>
+    <text x="600" y="132" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="6" fill="{{SKY}}">THINK &#183; BUILD &#183; INNOVATE &#183; TRANSFORM</text>
+    <text x="600" y="162" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="2" fill="{{MUTED}}">MUKESHIMANA KEVIN &#183; KIGALI, RWANDA</text>
     <rect x="40" y="190" width="1120" height="2" rx="1" fill="url(#accent)" opacity="0.7"/>
   </g>
 </svg>

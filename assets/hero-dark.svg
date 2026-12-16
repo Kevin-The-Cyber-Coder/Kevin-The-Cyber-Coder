@@ -34,11 +34,11 @@
     <rect x="40" y="28" width="1120" height="56" rx="18" fill="url(#glass)" stroke="url(#stroke)"/>
     <circle cx="68" cy="56" r="6" fill="#F87171"/><circle cx="88" cy="56" r="6" fill="#FBBF24"/><circle cx="108" cy="56" r="6" fill="#34D399"/>
     <text x="132" y="62" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.5" fill="#F8FAFC">KEVIN OS</text>
-    <text x="236" y="62" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#94A3B8">v2.0 Â· cyber edition</text>
+    <text x="236" y="62" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" fill="#94A3B8">v2.0 &#183; cyber edition</text>
     <rect x="900" y="40" width="132" height="32" rx="16" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.35"/>
     <circle cx="920" cy="56" r="5" fill="#22C55E"><animate attributeName="r" values="4;6;4" dur="2.4s" repeatCount="indefinite"/></circle>
     <text x="934" y="61" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#38BDF8">ONLINE</text>
-    <text x="1128" y="61" text-anchor="end" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="1.5" fill="#94A3B8">KIGALI Â· RWANDA</text>
+    <text x="1128" y="61" text-anchor="end" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="1.5" fill="#94A3B8">KIGALI &#183; RWANDA</text>
 
     <!-- profile panel -->
     <rect x="40" y="110" width="640" height="400" rx="26" fill="url(#glass)" stroke="url(#stroke)"/>
@@ -53,8 +53,8 @@
     <text x="76" y="222" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="54" font-weight="700" letter-spacing="1" fill="#F8FAFC">MUKESHIMANA</text>
     <text x="76" y="282" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="54" font-weight="700" letter-spacing="1" fill="#F8FAFC">KEVIN</text>
     <text x="76" y="328" font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="28" font-style="italic" fill="#38BDF8">Kevin The Cyber Coder</text>
-    <text x="76" y="364" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="#94A3B8">Full-Stack Software Developer Â· AI Enthusiast</text>
-    <text x="76" y="388" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="#94A3B8">Technology Innovator Â· Aspiring Entrepreneur</text>
+    <text x="76" y="364" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="#94A3B8">Full-Stack Software Developer &#183; AI Enthusiast</text>
+    <text x="76" y="388" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="14" fill="#94A3B8">Technology Innovator &#183; Aspiring Entrepreneur</text>
     <line x1="76" y1="414" x2="644" y2="414" stroke="#94A3B8" stroke-opacity="0.45"/>
     <g font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">
       <rect x="76" y="436" width="112" height="32" rx="16" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.35"/><text x="132" y="457" text-anchor="middle" fill="#38BDF8">FULL-STACK</text>
