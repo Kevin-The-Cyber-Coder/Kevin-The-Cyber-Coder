@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from collections import Counter
@@ -80,7 +81,7 @@ query($login: String!, $cursor: String!) {
 """
 
 
-def request_json(url: str, payload: dict | None = None) -> dict:
+def request_json(url: str, payload: dict | None = None, attempts: int = 3) -> dict:
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "kevin-profile-stats",
@@ -92,9 +93,21 @@ def request_json(url: str, payload: dict | None = None) -> dict:
     if payload is not None:
         data = json.dumps(payload).encode("utf-8")
         headers["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=data, headers=headers, method="POST" if data else "GET")
-    with urllib.request.urlopen(req, timeout=30) as response:
-        return json.loads(response.read().decode("utf-8"))
+
+    last_error: Exception | None = None
+    for attempt in range(attempts):
+        req = urllib.request.Request(url, data=data, headers=headers, method="POST" if data else "GET")
+        try:
+            with urllib.request.urlopen(req, timeout=30) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError:
+            # Auth/rate-limit errors are resolved by the caller's fallback chain.
+            raise
+        except Exception as exc:  # noqa: BLE001 - retry transient network failures
+            last_error = exc
+            if attempt < attempts - 1:
+                time.sleep(1.5 * (attempt + 1))
+    raise last_error if last_error else RuntimeError("request failed")
 
 
 def streak_stats(days: list[tuple[str, int]]) -> tuple[int, int]:
@@ -137,11 +150,11 @@ def collect_stats() -> dict:
         "contributions": None,
         "current_streak": None,
         "longest_streak": None,
-        "public_repos": 0,
-        "followers": 0,
-        "stars": 0,
+        "public_repos": None,
+        "followers": None,
+        "stars": None,
         "languages": [],
-        "source": "GitHub GraphQL API",
+        "source": "stats temporarily unavailable",
     }
 
     try:
@@ -185,6 +198,7 @@ def collect_stats() -> dict:
 
         stats["stars"] = sum(int(n.get("stargazerCount") or 0) for n in nodes)
         stats["languages"] = top_languages(nodes)
+        stats["source"] = "GitHub GraphQL API"
         return stats
     except Exception as exc:  # noqa: BLE001 - fall back to REST below
         print(f"GraphQL stats failed: {exc}", file=sys.stderr)
@@ -197,9 +211,9 @@ def collect_stats() -> dict:
 
         nodes: list[dict] = []
         page = 1
-        while page <= 5:
+        while page <= 10:
             repos = request_json(
-                f"https://api.github.com/users/{LOGIN}/repos?per_page=100&page={page}&type=owner"
+                f"https://api.github.com/users/{LOGIN}/repos?per_page=30&page={page}&type=owner"
             )
             if not isinstance(repos, list) or not repos:
                 break
@@ -210,7 +224,7 @@ def collect_stats() -> dict:
                 }
                 for repo in repos
             )
-            if len(repos) < 100:
+            if len(repos) < 30:
                 break
             page += 1
 
@@ -221,6 +235,26 @@ def collect_stats() -> dict:
         print(f"REST stats failed: {exc}", file=sys.stderr)
         stats["source"] = "stats temporarily unavailable"
 
+    # Public contribution calendar fallback (no extra token scope required).
+    try:
+        data = request_json(
+            f"https://github-contributions-api.jogruber.de/v4/{LOGIN}?y=last"
+        )
+        days = [
+            (item["date"], int(item["count"]))
+            for item in (data.get("contributions") or [])
+            if item.get("date") and item.get("count") is not None
+        ]
+        if days:
+            stats["contributions"] = sum(count for _, count in days)
+            stats["current_streak"], stats["longest_streak"] = streak_stats(days)
+            if stats["source"].startswith("GitHub REST API"):
+                stats["source"] = "GitHub REST API + public contribution data"
+            elif stats["source"].startswith("stats temporarily"):
+                stats["source"] = "Public contribution data (repository stats unavailable)"
+    except Exception as exc:  # noqa: BLE001 - contribution data stays unavailable
+        print(f"Public contribution data failed: {exc}", file=sys.stderr)
+
     return stats
 
 
@@ -229,14 +263,18 @@ def svg(pal: dict, stats: dict) -> str:
         return "—" if value is None else f"{value:,}{suffix}"
 
     contributions = num(stats["contributions"])
+    contrib_sub = "last 12 months" if stats["contributions"] is not None else "data unavailable"
     current = num(stats["current_streak"])
     longest = stats["longest_streak"]
     streak_sub = f"days · longest {longest:,}" if longest is not None else "data unavailable"
     repos = num(stats["public_repos"])
-    repo_sub = f"followers {stats['followers']:,} · stars {stats['stars']:,}"
+    if stats["followers"] is None or stats["stars"] is None:
+        repo_sub = "data unavailable"
+    else:
+        repo_sub = f"followers {stats['followers']:,} · stars {stats['stars']:,}"
 
     cards = [
-        ("CONTRIBUTIONS", contributions, "last 12 months", "bars"),
+        ("CONTRIBUTIONS", contributions, contrib_sub, "bars"),
         ("CURRENT STREAK", current, streak_sub, "flame"),
         ("REPOSITORIES", repos, repo_sub, "repo"),
     ]
