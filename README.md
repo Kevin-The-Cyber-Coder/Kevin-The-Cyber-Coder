@@ -454,29 +454,6 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-## GitHub Achievements
-
-<details>
-  <summary><b>GitHub Trophies &amp; Achievements</b></summary>
-  <br/>
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=7">
-      <img src="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub profile trophies for Kevin The Cyber Coder">
-    </picture>
-  </p>
-  <p align="center"><sub>Trophies are rendered from GitHub data by a third-party service and may occasionally be unavailable.</sub></p>
-</details>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-    <img src="assets/divider-dark.svg" alt="" width="100%">
-  </picture>
-</p>
-
 ## Developer Philosophy
 
 <p align="center">
