@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" role="img" aria-label="MAKE IT AI project icon">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.82"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.42"/></linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0EA5E9" stop-opacity="0.65"/><stop offset="0.5" stop-color="#2563EB" stop-opacity="0.35"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0.65"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0EA5E9"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="28"/></filter>
+    <clipPath id="tile"><rect x="10" y="10" width="260" height="260" rx="36"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="10" y="10" width="260" height="260" rx="36" fill="url(#glass)" stroke="url(#stroke)"/>
+    <circle cx="210" cy="60" r="90" fill="#38BDF8" opacity="0.20" filter="url(#blur)"><animate attributeName="opacity" values="0.14;0.24;0.14" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="220" r="80" fill="#0EA5E9" opacity="0.12" filter="url(#blur)"/>
+    <g transform="rotate(18 140 140)"><rect x="-360" y="0" width="200" height="280" fill="url(#shine)"><animateTransform attributeName="transform" type="translate" values="0 0;720 0" dur="9s" repeatCount="indefinite"/></rect></g>
+    <g transform="translate(140 120)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="6s" repeatCount="indefinite"/>
+        <g fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-42 -28 h84 a14 14 0 0 1 14 14 v34 a14 14 0 0 1 -14 14 h-38 l-24 18 v-18 h-22 a14 14 0 0 1 -14 -14 v-34 a14 14 0 0 1 14 -14 z"/>
+  <path d="M-18 0 h36 M-18 16 h22"/>
+  <path d="M38 -46 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4 z" fill="#7C3AED" stroke="none"/>
+</g>
+      </g>
+    </g>
+    <text x="140" y="226" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#0B1226">MAKE IT AI</text>
+    <text x="140" y="248" text-anchor="middle" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="9" letter-spacing="2" fill="#475569">AI ASSISTANT</text>
+    <rect x="10" y="10" width="260" height="260" rx="36" fill="none" stroke="url(#stroke)"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-label="Think. Build. Innovate. Transform.">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.82"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.42"/></linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0EA5E9" stop-opacity="0.65"/><stop offset="0.5" stop-color="#2563EB" stop-opacity="0.35"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0.65"/></linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0EA5E9"/><stop offset="0.5" stop-color="#0B1226"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+    <clipPath id="pill"><rect x="20" y="16" width="1160" height="64" rx="32"/></clipPath>
+  </defs>
+  <rect x="20" y="16" width="1160" height="64" rx="32" fill="url(#glass)" stroke="url(#stroke)"/>
+  <g clip-path="url(#pill)">
+    <g font-family="'Bodoni Moda','Didot','Playfair Display',Georgia,serif" font-size="22" letter-spacing="5" fill="url(#text)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1600 0" dur="24s" repeatCount="indefinite"/>
+      <text x="40" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦</text>
+      <text x="1640" y="57" textLength="1600" lengthAdjust="spacing">THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦  THINK.  BUILD.  INNOVATE.  TRANSFORM.  âœ¦</text>
+    </g>
+  </g>
+</svg>
