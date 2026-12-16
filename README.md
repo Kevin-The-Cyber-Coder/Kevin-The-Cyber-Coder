@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Kevin OS glass dashboard for Mukeshimana Kevin ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Kevin The Cyber Coder" width="100%">
+    <img src="assets/hero-dark.svg" alt="Kevin OS glass dashboard for Mukeshimana Kevin — Kevin The Cyber Coder" width="100%">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 <h3 align="center">KEVIN THE CYBER CODER</h3>
 
 <p align="center">
-  <b>Full-Stack Software Developer Ãƒâ€šÃ‚Â· AI Enthusiast Ãƒâ€šÃ‚Â· Technology Innovator Ãƒâ€šÃ‚Â· Aspiring Entrepreneur</b>
+  <b>Full-Stack Software Developer · AI Enthusiast · Technology Innovator · Aspiring Entrepreneur</b>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <em>Building intelligent, scalable, and impactful digital solutions from Kigali, Rwanda ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â·ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â¼.</em>
+  <em>Building intelligent, scalable, and impactful digital solutions from Kigali, Rwanda 🇷🇼.</em>
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@
   </picture>
 </p>
 
-I am **Mukeshimana Kevin**, also known as **Kevin The Cyber Coder** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â a passionate software developer and technology enthusiast based in **Kigali, Rwanda**. I build practical digital products with a focus on clean engineering, real-world impact, and continuous growth.
+I am **Mukeshimana Kevin**, also known as **Kevin The Cyber Coder** — a passionate software developer and technology enthusiast based in **Kigali, Rwanda**. I build practical digital products with a focus on clean engineering, real-world impact, and continuous growth.
 
 My journey in software development is driven by curiosity and discipline: I enjoy turning ideas into working systems, learning modern technologies, and solving problems that matter. My interests span **full-stack development, artificial intelligence, agentic AI, cybersecurity, automation, database engineering, mobile development, game development, embedded systems, robotics, IoT, and machine learning**.
 
@@ -98,7 +98,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </tr>
   <tr>
     <td><b>Location</b></td>
-    <td>Kigali, Rwanda ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â·ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â¼</td>
+    <td>Kigali, Rwanda 🇷🇼</td>
   </tr>
   <tr>
     <td><b>Brand / Company</b></td>
@@ -114,7 +114,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </tr>
   <tr>
     <td><b>Open to</b></td>
-    <td>Collaboration Ãƒâ€šÃ‚Â· Open-source Ãƒâ€šÃ‚Â· Innovative product work</td>
+    <td>Collaboration · Open-source · Innovative product work</td>
   </tr>
 </table>
 
@@ -128,7 +128,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 ## Technical Skills
 
-> A transparent snapshot of my toolkit Ã¢â‚¬â€ established practices and active learning areas are clearly separated.
+> A transparent snapshot of my toolkit — established practices and active learning areas are clearly separated.
 
 ### Core Languages
 
@@ -140,7 +140,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`JavaScript` Ã‚Â· `TypeScript` Ã‚Â· `Python` Ã‚Â· `HTML5` Ã‚Â· `CSS3` Ã‚Â· `PHP` Ã‚Â· `C++` Ã‚Â· `SQL`
+`JavaScript` · `TypeScript` · `Python` · `HTML5` · `CSS3` · `PHP` · `C++` · `SQL`
 
 ### Frontend Development
 
@@ -152,7 +152,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`React` Ã‚Â· `Next.js` Ã‚Â· `Vue` Ã‚Â· `Tailwind CSS` Ã‚Â· `Redux` Ã‚Â· `Vite` Ã‚Â· `Responsive UI`
+`React` · `Next.js` · `Vue` · `Tailwind CSS` · `Redux` · `Vite` · `Responsive UI`
 
 ### Backend & APIs
 
@@ -164,7 +164,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Node.js` Ã‚Â· `Express.js` Ã‚Â· `Django` Ã‚Â· `FastAPI` Ã‚Â· `REST APIs`
+`Node.js` · `Express.js` · `Django` · `FastAPI` · `REST APIs`
 
 ### Databases & Backend Services
 
@@ -176,7 +176,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`MongoDB` Ã‚Â· `MySQL` Ã‚Â· `PostgreSQL` Ã‚Â· `Firebase`
+`MongoDB` · `MySQL` · `PostgreSQL` · `Firebase`
 
 ### Mobile, Game Dev & Systems
 
@@ -188,7 +188,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Android` Ã‚Â· `Kotlin` Ã‚Â· `Swift` Ã‚Â· `Dart / Flutter` Ã‚Â· `Java` Ã‚Â· `C#` Ã‚Â· `Unity` Ã‚Â· `Unreal Engine` Ã‚Â· `Game Systems`
+`Android` · `Kotlin` · `Swift` · `Dart / Flutter` · `Java` · `C#` · `Unity` · `Unreal Engine` · `Game Systems`
 
 ### AI, Automation & Emerging Tech
 
@@ -200,7 +200,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Artificial Intelligence` Ã‚Â· `Generative AI` Ã‚Â· `AI Assistants` Ã‚Â· `Agentic Workflows` Ã‚Â· `AI Integration` Ã‚Â· `Automation` Ã‚Â· `Machine Learning` Ã‚Â· `IoT` Ã‚Â· `Robotics` Ã‚Â· `Embedded Systems`
+`Artificial Intelligence` · `Generative AI` · `AI Assistants` · `Agentic Workflows` · `AI Integration` · `Automation` · `Machine Learning` · `IoT` · `Robotics` · `Embedded Systems`
 
 ### Tools & Platforms
 
@@ -212,7 +212,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Git` Ã‚Â· `GitHub` Ã‚Â· `VS Code` Ã‚Â· `Postman` Ã‚Â· `Docker` Ã‚Â· `Vercel` Ã‚Â· `Render` Ã‚Â· `Linux` Ã‚Â· `AWS (learning)`
+`Git` · `GitHub` · `VS Code` · `Postman` · `Docker` · `Vercel` · `Render` · `Linux` · `AWS (learning)`
 
 <details>
   <summary><b>Skill transparency note</b></summary>
@@ -251,7 +251,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 ## Featured Projects
 
 <p align="center">
-  <i>Four builds and concepts that reflect how I think Ã¢â‚¬â€ verified repository and demo links only.</i>
+  <i>Four builds and concepts that reflect how I think — verified repository and demo links only.</i>
 </p>
 
 ### GuraNeza
@@ -265,16 +265,16 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  An e-commerce marketplace concept connecting local sellers and customers in Rwanda Ã¢â‚¬â€ evolving into a secure multi-vendor platform with RBAC, seller onboarding, and admin operations.
+  An e-commerce marketplace concept connecting local sellers and customers in Rwanda — evolving into a secure multi-vendor platform with RBAC, seller onboarding, and admin operations.
 </p>
 
 <p align="center">
-  <code>JavaScript</code> Ã‚Â· <code>MERN</code> Ã‚Â· <code>MongoDB</code> Ã‚Â· <code>Express</code> Ã‚Â· <code>React</code> Ã‚Â· <code>Node.js</code>
+  <code>JavaScript</code> · <code>MERN</code> · <code>MongoDB</code> · <code>Express</code> · <code>React</code> · <code>Node.js</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> Live Ã‚Â· evolving &nbsp;Ã‚Â·&nbsp;
-  <a href="https://github.com/Kevin-The-Cyber-Coder/GuraNeza">Repository</a> &nbsp;Ã‚Â·&nbsp;
+  <b>Status:</b> Live · evolving &nbsp;·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/GuraNeza">Repository</a> &nbsp;·&nbsp;
   <a href="https://guraneza-ja1a.onrender.com/">Live Demo</a>
 </p>
 
@@ -297,15 +297,15 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  An AI-powered assistant concept for software development, cybersecurity assistance, and agentic workflows Ã¢â‚¬â€ designed to support developers with intelligent, context-aware automation.
+  An AI-powered assistant concept for software development, cybersecurity assistance, and agentic workflows — designed to support developers with intelligent, context-aware automation.
 </p>
 
 <p align="center">
-  <code>AI</code> Ã‚Â· <code>Agentic Workflows</code> Ã‚Â· <code>Automation</code> Ã‚Â· <code>Cybersecurity</code>
+  <code>AI</code> · <code>Agentic Workflows</code> · <code>Automation</code> · <code>Cybersecurity</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> Concept / In Development &nbsp;Ã‚Â·&nbsp;
+  <b>Status:</b> Concept / In Development &nbsp;·&nbsp;
   <i>Public repository link will be added when available.</i>
 </p>
 
@@ -328,16 +328,16 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  A full-stack school management platform for ESSA Nyarugunga Ã¢â‚¬â€ public website, admissions flow, and eight secure role-based portals.
+  A full-stack school management platform for ESSA Nyarugunga — public website, admissions flow, and eight secure role-based portals.
 </p>
 
 <p align="center">
-  <code>JavaScript</code> Ã‚Â· <code>Full-Stack Web</code> Ã‚Â· <code>Role-Based Portals</code>
+  <code>JavaScript</code> · <code>Full-Stack Web</code> · <code>Role-Based Portals</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> Live &nbsp;Ã‚Â·&nbsp;
-  <a href="https://github.com/Kevin-The-Cyber-Coder/essa-nyarugunga-sms">Repository</a> &nbsp;Ã‚Â·&nbsp;
+  <b>Status:</b> Live &nbsp;·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/essa-nyarugunga-sms">Repository</a> &nbsp;·&nbsp;
   <a href="https://essa-nyarugunga-school-complex-syst-eta.vercel.app/">Live Demo</a>
 </p>
 
@@ -360,16 +360,16 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  An interactive developer portfolio concept inspired by the macOS desktop experience Ã¢â‚¬â€ designed to present projects and personality in a memorable way.
+  An interactive developer portfolio concept inspired by the macOS desktop experience — designed to present projects and personality in a memorable way.
 </p>
 
 <p align="center">
-  <code>TypeScript</code> Ã‚Â· <code>Web UI</code>
+  <code>TypeScript</code> · <code>Web UI</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> In Progress &nbsp;Ã‚Â·&nbsp;
-  <a href="https://github.com/Kevin-The-Cyber-Coder/me-mac-os">Repository</a> &nbsp;Ã‚Â·&nbsp;
+  <b>Status:</b> In Progress &nbsp;·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/me-mac-os">Repository</a> &nbsp;·&nbsp;
   <i>Live demo coming soon</i>
 </p>
 
@@ -388,25 +388,25 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 ## What I'm Currently Exploring
 
 <p align="center">
-  <i>Active learning and development interests Ã¢â‚¬â€ not claims of expertise.</i>
+  <i>Active learning and development interests — not claims of expertise.</i>
 </p>
 
 <table>
   <tr>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Advanced Full-Stack Development</b><br/><sub>Architecture, performance, and production-ready web applications.</sub></td>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>AI-Powered Applications</b><br/><sub>Practical AI integration, assistants, and intelligent product experiences.</sub></td>
+    <td width="50%" valign="top">▸ <b>Advanced Full-Stack Development</b><br/><sub>Architecture, performance, and production-ready web applications.</sub></td>
+    <td width="50%" valign="top">▸ <b>AI-Powered Applications</b><br/><sub>Practical AI integration, assistants, and intelligent product experiences.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Agentic AI Systems</b><br/><sub>Autonomous workflows, tool use, and context-aware automation.</sub></td>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Cybersecurity &amp; Secure Software Engineering</b><br/><sub>Secure design, defensive thinking, and trustworthy systems.</sub></td>
+    <td width="50%" valign="top">▸ <b>Agentic AI Systems</b><br/><sub>Autonomous workflows, tool use, and context-aware automation.</sub></td>
+    <td width="50%" valign="top">▸ <b>Cybersecurity &amp; Secure Software Engineering</b><br/><sub>Secure design, defensive thinking, and trustworthy systems.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Database Architecture</b><br/><sub>Data modeling, reliability, and backend performance.</sub></td>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Cloud Technologies &amp; Deployment</b><br/><sub>Scalable hosting, delivery, and operational excellence.</sub></td>
+    <td width="50%" valign="top">▸ <b>Database Architecture</b><br/><sub>Data modeling, reliability, and backend performance.</sub></td>
+    <td width="50%" valign="top">▸ <b>Cloud Technologies &amp; Deployment</b><br/><sub>Scalable hosting, delivery, and operational excellence.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Software Architecture &amp; Scalable Applications</b><br/><sub>Clean boundaries, maintainability, and systems that grow.</sub></td>
-    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Open-Source Development</b><br/><sub>Collaboration, shared knowledge, and community contribution.</sub></td>
+    <td width="50%" valign="top">▸ <b>Software Architecture &amp; Scalable Applications</b><br/><sub>Clean boundaries, maintainability, and systems that grow.</sub></td>
+    <td width="50%" valign="top">▸ <b>Open-Source Development</b><br/><sub>Collaboration, shared knowledge, and community contribution.</sub></td>
   </tr>
 </table>
 
@@ -429,7 +429,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  <sub>Live contributions, streak, repositories, followers, stars, and top languages â€” generated from GitHub data and refreshed daily by GitHub Actions.</sub>
+  <sub>Live contributions, streak, repositories, followers, stars, and top languages — generated from GitHub data and refreshed daily by GitHub Actions.</sub>
 </p>
 
 ### Contribution Snake
@@ -527,7 +527,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  <sub>Based in Kigali, Rwanda ðŸ‡·ðŸ‡¼ Â· Open to collaboration and impactful product work.</sub>
+  <sub>Based in Kigali, Rwanda 🇷🇼 · Open to collaboration and impactful product work.</sub>
 </p>
 
 <p align="center">
@@ -539,13 +539,13 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  <i>I'm <b>Mukeshimana Kevin</b> â€” <b>Kevin The Cyber Coder</b> â€” building real solutions, learning relentlessly, and creating technology that makes a difference.</i>
+  <i>I'm <b>Mukeshimana Kevin</b> — <b>Kevin The Cyber Coder</b> — building real solutions, learning relentlessly, and creating technology that makes a difference.</i>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer-dark.svg" alt="Let's build something meaningful â€” Mukeshimana Kevin, Kigali, Rwanda" width="100%">
+    <img src="assets/footer-dark.svg" alt="Let's build something meaningful — Mukeshimana Kevin, Kigali, Rwanda" width="100%">
   </picture>
 </p>
