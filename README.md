@@ -134,9 +134,9 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=light">
-    <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=dark" alt="Core language icons">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cpython%2Chtml%2Ccss%2Cphp%2Ccpp&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cpython%2Chtml%2Ccss%2Cphp%2Ccpp&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=js%2Cts%2Cpython%2Chtml%2Ccss%2Cphp%2Ccpp&amp;theme=dark" alt="Core language icons">
   </picture>
 </p>
 
@@ -146,9 +146,9 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=light">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=dark" alt="Frontend technology icons">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvue%2Ctailwind%2Credux%2Cvite&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvue%2Ctailwind%2Credux%2Cvite&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvue%2Ctailwind%2Credux%2Cvite&amp;theme=dark" alt="Frontend technology icons">
   </picture>
 </p>
 
@@ -158,9 +158,9 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=light">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" alt="Backend technology icons">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cdjango%2Cfastapi&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cdjango%2Cfastapi&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cdjango%2Cfastapi&amp;theme=dark" alt="Backend technology icons">
   </picture>
 </p>
 
@@ -170,9 +170,9 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=light">
-    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark" alt="Database icons">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb%2Cmysql%2Cpostgres%2Cfirebase&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb%2Cmysql%2Cpostgres%2Cfirebase&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=mongodb%2Cmysql%2Cpostgres%2Cfirebase&amp;theme=dark" alt="Database icons">
   </picture>
 </p>
 
@@ -182,9 +182,9 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=light">
-    <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=dark" alt="Mobile and game development icons">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio%2Ckotlin%2Cswift%2Cdart%2Cflutter%2Cunity%2Cunreal%2Ccs%2Cjava&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=androidstudio%2Ckotlin%2Cswift%2Cdart%2Cflutter%2Cunity%2Cunreal%2Ccs%2Cjava&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=androidstudio%2Ckotlin%2Cswift%2Cdart%2Cflutter%2Cunity%2Cunreal%2Ccs%2Cjava&amp;theme=dark" alt="Mobile and game development icons">
   </picture>
 </p>
 
@@ -194,9 +194,9 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=light">
-    <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" alt="AI technology icons">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow%2Cpytorch&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow%2Cpytorch&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=tensorflow%2Cpytorch&amp;theme=dark" alt="AI technology icons">
   </picture>
 </p>
 
@@ -206,9 +206,9 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=light">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=dark" alt="Tools and platform icons">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cpostman%2Cdocker%2Cvercel%2Clinux%2Caws&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cpostman%2Cdocker%2Cvercel%2Clinux%2Caws&amp;theme=light">
+    <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cpostman%2Cdocker%2Cvercel%2Clinux%2Caws&amp;theme=dark" alt="Tools and platform icons">
   </picture>
 </p>
 
