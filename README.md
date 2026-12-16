@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Kevin OS glass dashboard for Mukeshimana Kevin Ã¢â‚¬â€ Kevin The Cyber Coder" width="100%">
+    <img src="assets/hero-dark.svg" alt="Kevin OS glass dashboard for Mukeshimana Kevin ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Kevin The Cyber Coder" width="100%">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 <h3 align="center">KEVIN THE CYBER CODER</h3>
 
 <p align="center">
-  <b>Full-Stack Software Developer Ã‚Â· AI Enthusiast Ã‚Â· Technology Innovator Ã‚Â· Aspiring Entrepreneur</b>
+  <b>Full-Stack Software Developer Ãƒâ€šÃ‚Â· AI Enthusiast Ãƒâ€šÃ‚Â· Technology Innovator Ãƒâ€šÃ‚Â· Aspiring Entrepreneur</b>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <em>Building intelligent, scalable, and impactful digital solutions from Kigali, Rwanda Ã°Å¸â€¡Â·Ã°Å¸â€¡Â¼.</em>
+  <em>Building intelligent, scalable, and impactful digital solutions from Kigali, Rwanda ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â·ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â¼.</em>
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@
   </picture>
 </p>
 
-I am **Mukeshimana Kevin**, also known as **Kevin The Cyber Coder** Ã¢â‚¬â€ a passionate software developer and technology enthusiast based in **Kigali, Rwanda**. I build practical digital products with a focus on clean engineering, real-world impact, and continuous growth.
+I am **Mukeshimana Kevin**, also known as **Kevin The Cyber Coder** ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â a passionate software developer and technology enthusiast based in **Kigali, Rwanda**. I build practical digital products with a focus on clean engineering, real-world impact, and continuous growth.
 
 My journey in software development is driven by curiosity and discipline: I enjoy turning ideas into working systems, learning modern technologies, and solving problems that matter. My interests span **full-stack development, artificial intelligence, agentic AI, cybersecurity, automation, database engineering, mobile development, game development, embedded systems, robotics, IoT, and machine learning**.
 
@@ -98,7 +98,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </tr>
   <tr>
     <td><b>Location</b></td>
-    <td>Kigali, Rwanda Ã°Å¸â€¡Â·Ã°Å¸â€¡Â¼</td>
+    <td>Kigali, Rwanda ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â·ÃƒÂ°Ã…Â¸Ã¢â‚¬Â¡Ã‚Â¼</td>
   </tr>
   <tr>
     <td><b>Brand / Company</b></td>
@@ -114,7 +114,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </tr>
   <tr>
     <td><b>Open to</b></td>
-    <td>Collaboration Ã‚Â· Open-source Ã‚Â· Innovative product work</td>
+    <td>Collaboration Ãƒâ€šÃ‚Â· Open-source Ãƒâ€šÃ‚Â· Innovative product work</td>
   </tr>
 </table>
 
@@ -128,7 +128,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 ## Technical Skills
 
-> A transparent snapshot of my toolkit â€” established practices and active learning areas are clearly separated.
+> A transparent snapshot of my toolkit Ã¢â‚¬â€ established practices and active learning areas are clearly separated.
 
 ### Core Languages
 
@@ -140,7 +140,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`JavaScript` Â· `TypeScript` Â· `Python` Â· `HTML5` Â· `CSS3` Â· `PHP` Â· `C++` Â· `SQL`
+`JavaScript` Ã‚Â· `TypeScript` Ã‚Â· `Python` Ã‚Â· `HTML5` Ã‚Â· `CSS3` Ã‚Â· `PHP` Ã‚Â· `C++` Ã‚Â· `SQL`
 
 ### Frontend Development
 
@@ -152,7 +152,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`React` Â· `Next.js` Â· `Vue` Â· `Tailwind CSS` Â· `Redux` Â· `Vite` Â· `Responsive UI`
+`React` Ã‚Â· `Next.js` Ã‚Â· `Vue` Ã‚Â· `Tailwind CSS` Ã‚Â· `Redux` Ã‚Â· `Vite` Ã‚Â· `Responsive UI`
 
 ### Backend & APIs
 
@@ -164,7 +164,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Node.js` Â· `Express.js` Â· `Django` Â· `FastAPI` Â· `REST APIs`
+`Node.js` Ã‚Â· `Express.js` Ã‚Â· `Django` Ã‚Â· `FastAPI` Ã‚Â· `REST APIs`
 
 ### Databases & Backend Services
 
@@ -176,7 +176,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`MongoDB` Â· `MySQL` Â· `PostgreSQL` Â· `Firebase`
+`MongoDB` Ã‚Â· `MySQL` Ã‚Â· `PostgreSQL` Ã‚Â· `Firebase`
 
 ### Mobile, Game Dev & Systems
 
@@ -188,7 +188,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Android` Â· `Kotlin` Â· `Swift` Â· `Dart / Flutter` Â· `Java` Â· `C#` Â· `Unity` Â· `Unreal Engine` Â· `Game Systems`
+`Android` Ã‚Â· `Kotlin` Ã‚Â· `Swift` Ã‚Â· `Dart / Flutter` Ã‚Â· `Java` Ã‚Â· `C#` Ã‚Â· `Unity` Ã‚Â· `Unreal Engine` Ã‚Â· `Game Systems`
 
 ### AI, Automation & Emerging Tech
 
@@ -200,7 +200,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Artificial Intelligence` Â· `Generative AI` Â· `AI Assistants` Â· `Agentic Workflows` Â· `AI Integration` Â· `Automation` Â· `Machine Learning` Â· `IoT` Â· `Robotics` Â· `Embedded Systems`
+`Artificial Intelligence` Ã‚Â· `Generative AI` Ã‚Â· `AI Assistants` Ã‚Â· `Agentic Workflows` Ã‚Â· `AI Integration` Ã‚Â· `Automation` Ã‚Â· `Machine Learning` Ã‚Â· `IoT` Ã‚Â· `Robotics` Ã‚Â· `Embedded Systems`
 
 ### Tools & Platforms
 
@@ -212,7 +212,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </picture>
 </p>
 
-`Git` Â· `GitHub` Â· `VS Code` Â· `Postman` Â· `Docker` Â· `Vercel` Â· `Render` Â· `Linux` Â· `AWS (learning)`
+`Git` Ã‚Â· `GitHub` Ã‚Â· `VS Code` Ã‚Â· `Postman` Ã‚Â· `Docker` Ã‚Â· `Vercel` Ã‚Â· `Render` Ã‚Â· `Linux` Ã‚Â· `AWS (learning)`
 
 <details>
   <summary><b>Skill transparency note</b></summary>
@@ -251,7 +251,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 ## Featured Projects
 
 <p align="center">
-  <i>Four builds and concepts that reflect how I think â€” verified repository and demo links only.</i>
+  <i>Four builds and concepts that reflect how I think Ã¢â‚¬â€ verified repository and demo links only.</i>
 </p>
 
 ### GuraNeza
@@ -265,16 +265,16 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  An e-commerce marketplace concept connecting local sellers and customers in Rwanda â€” evolving into a secure multi-vendor platform with RBAC, seller onboarding, and admin operations.
+  An e-commerce marketplace concept connecting local sellers and customers in Rwanda Ã¢â‚¬â€ evolving into a secure multi-vendor platform with RBAC, seller onboarding, and admin operations.
 </p>
 
 <p align="center">
-  <code>JavaScript</code> Â· <code>MERN</code> Â· <code>MongoDB</code> Â· <code>Express</code> Â· <code>React</code> Â· <code>Node.js</code>
+  <code>JavaScript</code> Ã‚Â· <code>MERN</code> Ã‚Â· <code>MongoDB</code> Ã‚Â· <code>Express</code> Ã‚Â· <code>React</code> Ã‚Â· <code>Node.js</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> Live Â· evolving &nbsp;Â·&nbsp;
-  <a href="https://github.com/Kevin-The-Cyber-Coder/GuraNeza">Repository</a> &nbsp;Â·&nbsp;
+  <b>Status:</b> Live Ã‚Â· evolving &nbsp;Ã‚Â·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/GuraNeza">Repository</a> &nbsp;Ã‚Â·&nbsp;
   <a href="https://guraneza-ja1a.onrender.com/">Live Demo</a>
 </p>
 
@@ -297,15 +297,15 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  An AI-powered assistant concept for software development, cybersecurity assistance, and agentic workflows â€” designed to support developers with intelligent, context-aware automation.
+  An AI-powered assistant concept for software development, cybersecurity assistance, and agentic workflows Ã¢â‚¬â€ designed to support developers with intelligent, context-aware automation.
 </p>
 
 <p align="center">
-  <code>AI</code> Â· <code>Agentic Workflows</code> Â· <code>Automation</code> Â· <code>Cybersecurity</code>
+  <code>AI</code> Ã‚Â· <code>Agentic Workflows</code> Ã‚Â· <code>Automation</code> Ã‚Â· <code>Cybersecurity</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> Concept / In Development &nbsp;Â·&nbsp;
+  <b>Status:</b> Concept / In Development &nbsp;Ã‚Â·&nbsp;
   <i>Public repository link will be added when available.</i>
 </p>
 
@@ -328,16 +328,16 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  A full-stack school management platform for ESSA Nyarugunga â€” public website, admissions flow, and eight secure role-based portals.
+  A full-stack school management platform for ESSA Nyarugunga Ã¢â‚¬â€ public website, admissions flow, and eight secure role-based portals.
 </p>
 
 <p align="center">
-  <code>JavaScript</code> Â· <code>Full-Stack Web</code> Â· <code>Role-Based Portals</code>
+  <code>JavaScript</code> Ã‚Â· <code>Full-Stack Web</code> Ã‚Â· <code>Role-Based Portals</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> Live &nbsp;Â·&nbsp;
-  <a href="https://github.com/Kevin-The-Cyber-Coder/essa-nyarugunga-sms">Repository</a> &nbsp;Â·&nbsp;
+  <b>Status:</b> Live &nbsp;Ã‚Â·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/essa-nyarugunga-sms">Repository</a> &nbsp;Ã‚Â·&nbsp;
   <a href="https://essa-nyarugunga-school-complex-syst-eta.vercel.app/">Live Demo</a>
 </p>
 
@@ -360,16 +360,16 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 </p>
 
 <p align="center">
-  An interactive developer portfolio concept inspired by the macOS desktop experience â€” designed to present projects and personality in a memorable way.
+  An interactive developer portfolio concept inspired by the macOS desktop experience Ã¢â‚¬â€ designed to present projects and personality in a memorable way.
 </p>
 
 <p align="center">
-  <code>TypeScript</code> Â· <code>Web UI</code>
+  <code>TypeScript</code> Ã‚Â· <code>Web UI</code>
 </p>
 
 <p align="center">
-  <b>Status:</b> In Progress &nbsp;Â·&nbsp;
-  <a href="https://github.com/Kevin-The-Cyber-Coder/me-mac-os">Repository</a> &nbsp;Â·&nbsp;
+  <b>Status:</b> In Progress &nbsp;Ã‚Â·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/me-mac-os">Repository</a> &nbsp;Ã‚Â·&nbsp;
   <i>Live demo coming soon</i>
 </p>
 
@@ -388,25 +388,25 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 ## What I'm Currently Exploring
 
 <p align="center">
-  <i>Active learning and development interests â€” not claims of expertise.</i>
+  <i>Active learning and development interests Ã¢â‚¬â€ not claims of expertise.</i>
 </p>
 
 <table>
   <tr>
-    <td width="50%" valign="top">â–¸ <b>Advanced Full-Stack Development</b><br/><sub>Architecture, performance, and production-ready web applications.</sub></td>
-    <td width="50%" valign="top">â–¸ <b>AI-Powered Applications</b><br/><sub>Practical AI integration, assistants, and intelligent product experiences.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Advanced Full-Stack Development</b><br/><sub>Architecture, performance, and production-ready web applications.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>AI-Powered Applications</b><br/><sub>Practical AI integration, assistants, and intelligent product experiences.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">â–¸ <b>Agentic AI Systems</b><br/><sub>Autonomous workflows, tool use, and context-aware automation.</sub></td>
-    <td width="50%" valign="top">â–¸ <b>Cybersecurity &amp; Secure Software Engineering</b><br/><sub>Secure design, defensive thinking, and trustworthy systems.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Agentic AI Systems</b><br/><sub>Autonomous workflows, tool use, and context-aware automation.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Cybersecurity &amp; Secure Software Engineering</b><br/><sub>Secure design, defensive thinking, and trustworthy systems.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">â–¸ <b>Database Architecture</b><br/><sub>Data modeling, reliability, and backend performance.</sub></td>
-    <td width="50%" valign="top">â–¸ <b>Cloud Technologies &amp; Deployment</b><br/><sub>Scalable hosting, delivery, and operational excellence.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Database Architecture</b><br/><sub>Data modeling, reliability, and backend performance.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Cloud Technologies &amp; Deployment</b><br/><sub>Scalable hosting, delivery, and operational excellence.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">â–¸ <b>Software Architecture &amp; Scalable Applications</b><br/><sub>Clean boundaries, maintainability, and systems that grow.</sub></td>
-    <td width="50%" valign="top">â–¸ <b>Open-Source Development</b><br/><sub>Collaboration, shared knowledge, and community contribution.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Software Architecture &amp; Scalable Applications</b><br/><sub>Clean boundaries, maintainability, and systems that grow.</sub></td>
+    <td width="50%" valign="top">Ã¢â€“Â¸ <b>Open-Source Development</b><br/><sub>Collaboration, shared knowledge, and community contribution.</sub></td>
   </tr>
 </table>
 
@@ -420,86 +420,132 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 ## GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kevin-The-Cyber-Coder/Kevin-The-Cyber-Coder/stats/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kevin-The-Cyber-Coder/Kevin-The-Cyber-Coder/stats/stats-light.svg">
+    <img src="https://raw.githubusercontent.com/Kevin-The-Cyber-Coder/Kevin-The-Cyber-Coder/stats/stats-dark.svg" alt="Glass GitHub statistics for Kevin The Cyber Coder" width="100%">
+  </picture>
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kevin-The-Cyber-Coder&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="Kevin The Cyber Coder GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kevin-The-Cyber-Coder&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Top languages used by Kevin The Cyber Coder" />
+<p align="center">
+  <sub>Live contributions, streak, repositories, followers, stars, and top languages â€” generated from GitHub data and refreshed daily by GitHub Actions.</sub>
+</p>
 
-<br/>
+### Contribution Snake
 
-<img src="https://streak-stats.demolab.com/?user=Kevin-The-Cyber-Coder&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub contribution streak for Kevin The Cyber Coder" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kevin-The-Cyber-Coder/Kevin-The-Cyber-Coder/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kevin-The-Cyber-Coder/Kevin-The-Cyber-Coder/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/Kevin-The-Cyber-Coder/Kevin-The-Cyber-Coder/output/snake-dark.svg" alt="Contribution snake animation for Kevin The Cyber Coder" width="100%">
+  </picture>
+</p>
 
-<br/>
+<p align="center">
+  <sub>If a card is still loading, the scheduled GitHub Actions workflow is likely refreshing the <code>stats</code> or <code>output</code> branch.</sub>
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kevin-The-Cyber-Coder&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" alt="GitHub activity graph for Kevin The Cyber Coder" width="100%" />
-
-</div>
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## GitHub Achievements
 
-<div align="center">
+<details>
+  <summary><b>GitHub Trophies &amp; Achievements</b></summary>
+  <br/>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=7">
+      <img src="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub profile trophies for Kevin The Cyber Coder">
+    </picture>
+  </p>
+  <p align="center"><sub>Trophies are rendered from GitHub data by a third-party service and may occasionally be unavailable.</sub></p>
+</details>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Kevin-The-Cyber-Coder&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub profile trophies for Kevin The Cyber Coder" />
-
-</div>
-
-<p align="center"><sub>Stats and trophies are rendered by third-party GitHub services and may occasionally be unavailable.</sub></p>
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## Developer Philosophy
 
-```text
-Build solutions, not just applications.
-Write clean, maintainable, and scalable code.
-Learn continuously and adapt fast.
-Think critically and solve real problems.
-Innovate with purpose.
-Collaborate, share knowledge, and contribute to open source.
-Turn ideas into working products.
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/marquee-light.svg">
+    <img src="assets/marquee-dark.svg" alt="Think. Build. Innovate. Transform." width="100%">
+  </picture>
+</p>
 
-<div align="center">
+- **Build solutions, not just applications.**
+- **Write clean, maintainable, and scalable code.**
+- **Learn continuously and adapt fast.**
+- **Think critically and solve real problems.**
+- **Innovate with purpose.**
+- **Collaborate, share knowledge, and contribute to open source.**
+- **Turn ideas into working products.**
 
-**THINK. BUILD. INNOVATE. TRANSFORM.**
+<p align="center">
+  <b>THINK. BUILD. INNOVATE. TRANSFORM.</b>
+</p>
 
-</div>
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## Connect With Me
 
-<div align="center">
+<p align="center">
+  I'm open to collaboration, open-source contributions, innovative projects, and meaningful tech conversations.
+</p>
 
-<p>I'm open to collaboration, open-source contributions, innovative projects, and meaningful tech conversations.</p>
+<p align="center">
+  <a href="https://github.com/Kevin-The-Cyber-Coder"><img src="https://img.shields.io/badge/GitHub-Kevin--The--Cyber--Coder-0B1226?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"></a>
+  <a href="mailto:mukeshimanakevin20@gmail.com"><img src="https://img.shields.io/badge/Gmail-mukeshimanakevin20%40gmail.com-0B1226?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Gmail"></a>
+  <a href="https://linkedin.com/in/KevinDevTeamPK"><img src="https://img.shields.io/badge/LinkedIn-KevinDevTeamPK-0B1226?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"></a>
+  <a href="https://x.com/KevinDevTeamPK"><img src="https://img.shields.io/badge/X-@KevinDevTeamPK-0B1226?style=for-the-badge&logo=x&logoColor=38BDF8" alt="X"></a>
+  <a href="https://discord.com/users/Kevincoder250"><img src="https://img.shields.io/badge/Discord-Kevincoder250-0B1226?style=for-the-badge&logo=discord&logoColor=38BDF8" alt="Discord"></a>
+</p>
 
-<a href="https://github.com/Kevin-The-Cyber-Coder"><img src="https://img.shields.io/badge/GitHub-Kevin--The--Cyber--Coder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:mukeshimanakevin20@gmail.com"><img src="https://img.shields.io/badge/Gmail-mukeshimanakevin20%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://linkedin.com/in/KevinDevTeamPK"><img src="https://img.shields.io/badge/LinkedIn-KevinDevTeamPK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/KevinDevTeamPK"><img src="https://img.shields.io/badge/X-@KevinDevTeamPK-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://discord.com/users/Kevincoder250"><img src="https://img.shields.io/badge/Discord-Kevincoder250-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<p align="center">
+  <a href="https://github.com/Kevin-The-Cyber-Coder?tab=followers"><img src="https://img.shields.io/badge/Follow_on_GitHub-0B1226?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Follow on GitHub"></a>
+  <a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repositories-0B1226?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore repositories"></a>
+</p>
 
-<br/><br/>
+<p align="center">
+  <sub>Based in Kigali, Rwanda ðŸ‡·ðŸ‡¼ Â· Open to collaboration and impactful product work.</sub>
+</p>
 
-<a href="https://github.com/Kevin-The-Cyber-Coder?tab=followers"><img src="https://img.shields.io/badge/Follow_on_GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Follow on GitHub" /></a>
-<a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Explore repositories" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
-</div>
+<p align="center">
+  <i>I'm <b>Mukeshimana Kevin</b> â€” <b>Kevin The Cyber Coder</b> â€” building real solutions, learning relentlessly, and creating technology that makes a difference.</i>
+</p>
 
----
-
-<div align="center">
-
-### Let's Build Something Meaningful
-
-I'm **Mukeshimana Kevin (Kevin The Cyber Coder)** Ã¢â‚¬â€ a developer focused on building real solutions, learning relentlessly, and creating technology that makes a difference.
-
-**"Think. Build. Innovate. Transform."**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:111827,100:0d1117&height=120&section=footer" width="100%" alt="Footer banner" />
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+    <img src="assets/footer-dark.svg" alt="Let's build something meaningful â€” Mukeshimana Kevin, Kigali, Rwanda" width="100%">
+  </picture>
+</p>
