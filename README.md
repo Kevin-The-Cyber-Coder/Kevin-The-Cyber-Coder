@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Kevin OS glass dashboard for Mukeshimana Kevin â€” Kevin The Cyber Coder" width="100%">
+    <img src="assets/hero-dark.svg" alt="Kevin OS glass dashboard for Mukeshimana Kevin Ã¢â‚¬â€ Kevin The Cyber Coder" width="100%">
   </picture>
 </p>
 
@@ -14,7 +14,7 @@
 <h3 align="center">KEVIN THE CYBER CODER</h3>
 
 <p align="center">
-  <b>Full-Stack Software Developer Â· AI Enthusiast Â· Technology Innovator Â· Aspiring Entrepreneur</b>
+  <b>Full-Stack Software Developer Ã‚Â· AI Enthusiast Ã‚Â· Technology Innovator Ã‚Â· Aspiring Entrepreneur</b>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <em>Building intelligent, scalable, and impactful digital solutions from Kigali, Rwanda ðŸ‡·ðŸ‡¼.</em>
+  <em>Building intelligent, scalable, and impactful digital solutions from Kigali, Rwanda Ã°Å¸â€¡Â·Ã°Å¸â€¡Â¼.</em>
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@
   </picture>
 </p>
 
-I am **Mukeshimana Kevin**, also known as **Kevin The Cyber Coder** â€” a passionate software developer and technology enthusiast based in **Kigali, Rwanda**. I build practical digital products with a focus on clean engineering, real-world impact, and continuous growth.
+I am **Mukeshimana Kevin**, also known as **Kevin The Cyber Coder** Ã¢â‚¬â€ a passionate software developer and technology enthusiast based in **Kigali, Rwanda**. I build practical digital products with a focus on clean engineering, real-world impact, and continuous growth.
 
 My journey in software development is driven by curiosity and discipline: I enjoy turning ideas into working systems, learning modern technologies, and solving problems that matter. My interests span **full-stack development, artificial intelligence, agentic AI, cybersecurity, automation, database engineering, mobile development, game development, embedded systems, robotics, IoT, and machine learning**.
 
@@ -98,7 +98,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </tr>
   <tr>
     <td><b>Location</b></td>
-    <td>Kigali, Rwanda ðŸ‡·ðŸ‡¼</td>
+    <td>Kigali, Rwanda Ã°Å¸â€¡Â·Ã°Å¸â€¡Â¼</td>
   </tr>
   <tr>
     <td><b>Brand / Company</b></td>
@@ -114,7 +114,7 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   </tr>
   <tr>
     <td><b>Open to</b></td>
-    <td>Collaboration Â· Open-source Â· Innovative product work</td>
+    <td>Collaboration Ã‚Â· Open-source Ã‚Â· Innovative product work</td>
   </tr>
 </table>
 
@@ -128,53 +128,88 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 
 ## Technical Skills
 
-> A transparent snapshot of my toolkit â€” technologies are grouped by practical use and learning focus.
+> A transparent snapshot of my toolkit â€” established practices and active learning areas are clearly separated.
 
-### Core Languages (used across public projects)
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=dark" alt="Core language icons" />
+### Core Languages
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=light">
+    <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,php,cpp&theme=dark" alt="Core language icons">
+  </picture>
 </p>
 
 `JavaScript` Â· `TypeScript` Â· `Python` Â· `HTML5` Â· `CSS3` Â· `PHP` Â· `C++` Â· `SQL`
 
 ### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=dark" alt="Frontend technology icons" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=light">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,redux,vite&theme=dark" alt="Frontend technology icons">
+  </picture>
 </p>
 
 `React` Â· `Next.js` Â· `Vue` Â· `Tailwind CSS` Â· `Redux` Â· `Vite` Â· `Responsive UI`
 
 ### Backend & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" alt="Backend technology icons" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=light">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" alt="Backend technology icons">
+  </picture>
 </p>
 
 `Node.js` Â· `Express.js` Â· `Django` Â· `FastAPI` Â· `REST APIs`
 
 ### Databases & Backend Services
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark" alt="Database icons" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=light">
+    <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase&theme=dark" alt="Database icons">
+  </picture>
 </p>
 
 `MongoDB` Â· `MySQL` Â· `PostgreSQL` Â· `Firebase`
 
-### Mobile, Game Dev & Systems (strength areas)
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=dark" alt="Mobile and game development icons" />
+### Mobile, Game Dev & Systems
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=light">
+    <img src="https://skillicons.dev/icons?i=androidstudio,kotlin,swift,dart,flutter,unity,unreal,cs,java&theme=dark" alt="Mobile and game development icons">
+  </picture>
 </p>
 
 `Android` Â· `Kotlin` Â· `Swift` Â· `Dart / Flutter` Â· `Java` Â· `C#` Â· `Unity` Â· `Unreal Engine` Â· `Game Systems`
 
 ### AI, Automation & Emerging Tech
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" alt="AI technology icons" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=light">
+    <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" alt="AI technology icons">
+  </picture>
 </p>
 
 `Artificial Intelligence` Â· `Generative AI` Â· `AI Assistants` Â· `Agentic Workflows` Â· `AI Integration` Â· `Automation` Â· `Machine Learning` Â· `IoT` Â· `Robotics` Â· `Embedded Systems`
 
 ### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=dark" alt="Tools and platform icons" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=light">
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel,linux,aws&theme=dark" alt="Tools and platform icons">
+  </picture>
 </p>
 
 `Git` Â· `GitHub` Â· `VS Code` Â· `Postman` Â· `Docker` Â· `Vercel` Â· `Render` Â· `Linux` Â· `AWS (learning)`
@@ -185,11 +220,15 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
   I actively build with JavaScript/TypeScript, web technologies, Node.js, Python, PHP, SQL, and C++ across public projects. I am also continuously learning and expanding my depth in areas such as Next.js, Django/FastAPI, cloud deployment, mobile/game development, cybersecurity, and advanced AI/agentic systems.
 </details>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## Technology Stack
-
-<div align="center">
 
 | Domain | Technologies |
 |---|---|
@@ -201,98 +240,183 @@ Beyond coding, I am deeply interested in **entrepreneurship, technology leadersh
 | **Mobile & Game Dev** | Android/Kotlin, Swift/iOS, Flutter/Dart, Unity (C#), Unreal Engine (C++) |
 | **Tools & Platforms** | Git, GitHub, VS Code, Postman, Docker, Vercel, Render, Linux, AWS |
 
-</div>
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## Featured Projects
 
-A selection of real projects and concepts that reflect what I build and where I'm headed. Repository/demo links are included only where verified.
+<p align="center">
+  <i>Four builds and concepts that reflect how I think â€” verified repository and demo links only.</i>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>GuraNeza</h3>
-      <p>An e-commerce marketplace concept connecting local sellers and customers in Rwanda â€” evolving into a secure multi-vendor platform with RBAC, seller onboarding, and admin operations.</p>
-      <p><b>Stack:</b> JavaScript, MERN (MongoDB, Express, React, Node.js)</p>
-      <p><b>Status:</b> Live (evolving)</p>
-      <p>
-        <a href="https://github.com/Kevin-The-Cyber-Coder/GuraNeza">Repository</a> Â·
-        <a href="https://guraneza-ja1a.onrender.com/">Live Demo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>ESSA Nyarugunga School Management System</h3>
-      <p>A full-stack school management platform for ESSA Nyarugunga with a public website, admissions flow, and secure role-based portals.</p>
-      <p><b>Stack:</b> JavaScript, Full-Stack Web</p>
-      <p><b>Status:</b> Live</p>
-      <p>
-        <a href="https://github.com/Kevin-The-Cyber-Coder/essa-nyarugunga-sms">Repository</a> Â·
-        <a href="https://essa-nyarugunga-school-complex-syst-eta.vercel.app/">Live Demo</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Developer Portfolio (Mac OS Inspired)</h3>
-      <p>An interactive developer portfolio concept inspired by the macOS desktop experience, designed to showcase projects and personality in a memorable way.</p>
-      <p><b>Stack:</b> TypeScript, Web UI</p>
-      <p><b>Status:</b> In Progress</p>
-      <p>
-        <a href="https://github.com/Kevin-The-Cyber-Coder/me-mac-os">Repository</a> Â·
-        <i>Live demo: to be added</i>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>AI Chat Hub (AI Assistant Project)</h3>
-      <p>An AI-powered chat/assistant project exploring practical AI integration and conversational experiences for real use cases.</p>
-      <p><b>Stack:</b> TypeScript, AI Integration</p>
-      <p><b>Status:</b> Prototype / Live demo available</p>
-      <p>
-        <a href="https://github.com/Kevin-The-Cyber-Coder/AI-Chat-Hub">Repository</a> Â·
-        <a href="https://replit.com/@kevineniyomurin/AI-Chat-Hub">Live Demo</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Smart Kigali App</h3>
-      <p>A smart-city reporting application concept focused on improving urban issue reporting and community-driven response.</p>
-      <p><b>Stack:</b> Vue, Web App</p>
-      <p><b>Status:</b> Public repository</p>
-      <p>
-        <a href="https://github.com/Kevin-The-Cyber-Coder/Smart-Kigali-App">Repository</a> Â·
-        <i>Live demo: to be added</i>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Hinga Fresh / MAKE IT AI ASSISTANT</h3>
-      <p><b>Hinga Fresh:</b> a smart agriculture initiative concept integrating IoT, robotics, and digital solutions. <b>MAKE IT AI ASSISTANT:</b> an AI assistant concept for software development, cybersecurity assistance, and agentic workflows.</p>
-      <p><b>Stack:</b> IoT / Robotics / AI (concept & research)</p>
-      <p><b>Status:</b> Concept / In Development</p>
-      <p>
-        <i>Public repository links will be added when available.</i>
-      </p>
-    </td>
-  </tr>
-</table>
+### GuraNeza
 
-<p align="center"><i>Want to see more? Explore all my repositories on <a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories">GitHub</a>.</i></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-guraneza-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-guraneza-light.svg">
+    <img src="assets/project-guraneza-dark.svg" width="180" alt="GuraNeza glass project icon">
+  </picture>
+</p>
 
----
+<p align="center">
+  An e-commerce marketplace concept connecting local sellers and customers in Rwanda â€” evolving into a secure multi-vendor platform with RBAC, seller onboarding, and admin operations.
+</p>
+
+<p align="center">
+  <code>JavaScript</code> Â· <code>MERN</code> Â· <code>MongoDB</code> Â· <code>Express</code> Â· <code>React</code> Â· <code>Node.js</code>
+</p>
+
+<p align="center">
+  <b>Status:</b> Live Â· evolving &nbsp;Â·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/GuraNeza">Repository</a> &nbsp;Â·&nbsp;
+  <a href="https://guraneza-ja1a.onrender.com/">Live Demo</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="80%">
+  </picture>
+</p>
+
+### MAKE IT AI ASSISTANT
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-ai-light.svg">
+    <img src="assets/project-ai-dark.svg" width="180" alt="MAKE IT AI ASSISTANT glass project icon">
+  </picture>
+</p>
+
+<p align="center">
+  An AI-powered assistant concept for software development, cybersecurity assistance, and agentic workflows â€” designed to support developers with intelligent, context-aware automation.
+</p>
+
+<p align="center">
+  <code>AI</code> Â· <code>Agentic Workflows</code> Â· <code>Automation</code> Â· <code>Cybersecurity</code>
+</p>
+
+<p align="center">
+  <b>Status:</b> Concept / In Development &nbsp;Â·&nbsp;
+  <i>Public repository link will be added when available.</i>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="80%">
+  </picture>
+</p>
+
+### ESSA Nyarugunga School Management System
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-essa-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-essa-light.svg">
+    <img src="assets/project-essa-dark.svg" width="180" alt="ESSA Nyarugunga School Management System glass project icon">
+  </picture>
+</p>
+
+<p align="center">
+  A full-stack school management platform for ESSA Nyarugunga â€” public website, admissions flow, and eight secure role-based portals.
+</p>
+
+<p align="center">
+  <code>JavaScript</code> Â· <code>Full-Stack Web</code> Â· <code>Role-Based Portals</code>
+</p>
+
+<p align="center">
+  <b>Status:</b> Live &nbsp;Â·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/essa-nyarugunga-sms">Repository</a> &nbsp;Â·&nbsp;
+  <a href="https://essa-nyarugunga-school-complex-syst-eta.vercel.app/">Live Demo</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="80%">
+  </picture>
+</p>
+
+### Developer Portfolio (Mac OS Inspired)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-portfolio-light.svg">
+    <img src="assets/project-portfolio-dark.svg" width="180" alt="Developer Portfolio Mac OS inspired glass project icon">
+  </picture>
+</p>
+
+<p align="center">
+  An interactive developer portfolio concept inspired by the macOS desktop experience â€” designed to present projects and personality in a memorable way.
+</p>
+
+<p align="center">
+  <code>TypeScript</code> Â· <code>Web UI</code>
+</p>
+
+<p align="center">
+  <b>Status:</b> In Progress &nbsp;Â·&nbsp;
+  <a href="https://github.com/Kevin-The-Cyber-Coder/me-mac-os">Repository</a> &nbsp;Â·&nbsp;
+  <i>Live demo coming soon</i>
+</p>
+
+<p align="center">
+  <sub>More public work: <a href="https://github.com/Kevin-The-Cyber-Coder/AI-Chat-Hub">AI Chat Hub</a>, <a href="https://github.com/Kevin-The-Cyber-Coder/Smart-Kigali-App">Smart Kigali App</a>, and all repositories on <a href="https://github.com/Kevin-The-Cyber-Coder?tab=repositories">GitHub</a>.</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## What I'm Currently Exploring
 
-- ðŸš€ Advanced Full-Stack Development
-- ðŸ¤– AI-powered applications and practical AI integration
-- ðŸ§  Agentic AI systems and agentic workflows
-- ðŸ” Cybersecurity and secure software engineering
-- ðŸ—„ï¸ Database architecture and backend performance
-- â˜ï¸ Cloud technologies and deployment
-- ðŸ—ï¸ Software architecture and scalable applications
-- ðŸŒ Open-source development and collaboration
+<p align="center">
+  <i>Active learning and development interests â€” not claims of expertise.</i>
+</p>
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">â–¸ <b>Advanced Full-Stack Development</b><br/><sub>Architecture, performance, and production-ready web applications.</sub></td>
+    <td width="50%" valign="top">â–¸ <b>AI-Powered Applications</b><br/><sub>Practical AI integration, assistants, and intelligent product experiences.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">â–¸ <b>Agentic AI Systems</b><br/><sub>Autonomous workflows, tool use, and context-aware automation.</sub></td>
+    <td width="50%" valign="top">â–¸ <b>Cybersecurity &amp; Secure Software Engineering</b><br/><sub>Secure design, defensive thinking, and trustworthy systems.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">â–¸ <b>Database Architecture</b><br/><sub>Data modeling, reliability, and backend performance.</sub></td>
+    <td width="50%" valign="top">â–¸ <b>Cloud Technologies &amp; Deployment</b><br/><sub>Scalable hosting, delivery, and operational excellence.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">â–¸ <b>Software Architecture &amp; Scalable Applications</b><br/><sub>Clean boundaries, maintainability, and systems that grow.</sub></td>
+    <td width="50%" valign="top">â–¸ <b>Open-Source Development</b><br/><sub>Collaboration, shared knowledge, and community contribution.</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="" width="100%">
+  </picture>
+</p>
 
 ## GitHub Statistics
 
@@ -370,7 +494,7 @@ Turn ideas into working products.
 
 ### Let's Build Something Meaningful
 
-I'm **Mukeshimana Kevin (Kevin The Cyber Coder)** â€” a developer focused on building real solutions, learning relentlessly, and creating technology that makes a difference.
+I'm **Mukeshimana Kevin (Kevin The Cyber Coder)** Ã¢â‚¬â€ a developer focused on building real solutions, learning relentlessly, and creating technology that makes a difference.
 
 **"Think. Build. Innovate. Transform."**
 
